@@ -31,6 +31,7 @@
 # ## Component System
 
 # %%
+# %matplotlib inline
 from CADETProcess.processModel import ComponentSystem
 
 component_system = ComponentSystem()
